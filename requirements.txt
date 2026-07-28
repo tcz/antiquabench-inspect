@@ -1,0 +1,9 @@
+inspect-ai
+datasets
+pytest
+
+# Model providers (optional, install the one matching the --model you evaluate)
+# anthropic
+# openai
+# google-genai
+# mistralai

@@ -1,0 +1,38 @@
+# IDE
+.idea/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# Type checkers / tooling caches
+.mypy_cache/
+.ruff_cache/
+
+# Environment files
+.env
+
+# OS
+.DS_Store
