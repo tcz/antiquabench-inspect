@@ -1,7 +1,6 @@
 from inspect_ai import Task, task
 from inspect_ai.agent import react
 from inspect_ai.dataset import Sample, hf_dataset
-from inspect_ai.solver import TaskState
 
 from lean import set_up_lean_project
 from lean_scorer import lean4_correct_proof

@@ -13,3 +13,5 @@ For example:
 ```
 ANTHROPIC_API_KEY=your-key-here inspect eval src/eval.py --model anthropic/claude-sonnet-4-6 --limit 5
 ```
+
+Example run logs on Haiku 4.5: https://huggingface.co/spaces/tcz/antiquabench-logs
